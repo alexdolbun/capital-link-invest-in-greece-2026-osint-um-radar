@@ -1,0 +1,43 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "The Metropolitan Club",
+    "address": "1 East 60th Street, New York, NY 10065",
+    "role": "forum venue",
+    "event": "28th Annual Capital Link Invest in Greece Forum",
+    "date": "2026-12-07",
+    "osm": "way/265345825",
+    "source": "OpenStreetMap Nominatim"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9719357,
+     40.7648639
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "New York Yacht Club",
+    "address": "37 West 44th Street, New York, NY 10036",
+    "role": "Capital Link Hellenic Leadership Award Dinner",
+    "event": "28th Annual Capital Link Invest in Greece Forum",
+    "date": "2026-12-07",
+    "osm": "node/3759225465",
+    "source": "OpenStreetMap Nominatim"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9815595,
+     40.7555778
+    ]
+   }
+  }
+ ]
+}

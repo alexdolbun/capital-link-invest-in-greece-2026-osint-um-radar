@@ -1,0 +1,912 @@
+[
+ {
+  "i": 1,
+  "honorific": "Mr",
+  "name": "Nicolas Bornozis",
+  "display": "Mr. Nicolas Bornozis",
+  "title": "President",
+  "org": "Capital Link, Inc.",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/nicolas-bornozis.png",
+  "slug": "nicolas-bornozis"
+ },
+ {
+  "i": 2,
+  "honorific": "H.E",
+  "name": "Kyriakos Mitsotakis",
+  "display": "H.E. Kyriakos Mitsotakis",
+  "title": "Prime Minister",
+  "org": "Hellenic Republic (via Webcast)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Untitled_design_18-1.png",
+  "slug": "kyriakos-mitsotakis"
+ },
+ {
+  "i": 3,
+  "honorific": "Mr",
+  "name": "Dimitris Christopoulos",
+  "display": "Mr. Dimitris Christopoulos",
+  "title": "Partner",
+  "org": "D.C. CHRISTOPOULOS & PARTNERS LAW FIRM",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Dimitris-Christopoulos.png",
+  "slug": "dimitris-christopoulos"
+ },
+ {
+  "i": 4,
+  "honorific": "Mr",
+  "name": "Orestis Kavalakis",
+  "display": "Mr. Orestis Kavalakis",
+  "title": "Governor",
+  "org": "Recovery and Resilience Facility Coordination Agency",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Kavalakis_1.png",
+  "slug": "orestis-kavalakis"
+ },
+ {
+  "i": 5,
+  "honorific": "Dr",
+  "name": "Tasos Anastasatos",
+  "display": "Dr. Tasos Anastasatos",
+  "title": "Group Chief Economist & General Manager",
+  "org": "EUROBANK",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Tasos-Anastasatos-scaled.png",
+  "slug": "tasos-anastasatos"
+ },
+ {
+  "i": 6,
+  "honorific": "Dr",
+  "name": "Filippo Taddei",
+  "display": "Dr. Filippo Taddei",
+  "title": "Managing Director, Global Investment Research",
+  "org": "Goldman Sachs International",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Taddei__Filippo_photo-removebg-preview-modified.png",
+  "slug": "filippo-taddei"
+ },
+ {
+  "i": 7,
+  "honorific": "Ms",
+  "name": "Smaragda Rigakou",
+  "display": "Ms. Smaragda Rigakou",
+  "title": "Partner | Head of Capital Markets & Financial Services Regulation",
+  "org": "Zepos & Yannopoulos",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Smaragda-Rigakou.png",
+  "slug": "smaragda-rigakou"
+ },
+ {
+  "i": 8,
+  "honorific": "Ms",
+  "name": "Lillian Georgopoulou",
+  "display": "Ms. Lillian Georgopoulou",
+  "title": "Chief Listings Officer",
+  "org": "Euronext Athens",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Georgopoulou.png",
+  "slug": "lillian-georgopoulou"
+ },
+ {
+  "i": 9,
+  "honorific": "Mr",
+  "name": "Dimitris Kofitsas",
+  "display": "Mr. Dimitris Kofitsas",
+  "title": "Managing Director, EMEA Capital Solutions Group, Co-Head of Greece Investment Banking",
+  "org": "Goldman Sachs International",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Kofitsas-1.png",
+  "slug": "dimitris-kofitsas"
+ },
+ {
+  "i": 10,
+  "honorific": "Mr",
+  "name": "Konstantinos Kostopoulos",
+  "display": "Mr. Konstantinos Kostopoulos",
+  "title": "Managing Director, Head of Investment Banking Greece and Cyprus",
+  "org": "Morgan Stanley",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/kostopoulos-removebg-preview-modified.png",
+  "slug": "konstantinos-kostopoulos"
+ },
+ {
+  "i": 11,
+  "honorific": "H.E",
+  "name": "Dimitris Markopoulos",
+  "display": "H.E. Dimitris Markopoulos",
+  "title": "Deputy Minister of National Economy & Finance",
+  "org": "Hellenic Republic",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Markopoulos.png",
+  "slug": "dimitris-markopoulos"
+ },
+ {
+  "i": 12,
+  "honorific": "Mr",
+  "name": "George Mylonogiannis",
+  "display": "Mr. George Mylonogiannis",
+  "title": "Founding Member",
+  "org": "Fortsakis, Diakopoulos & Associates Law Firm (FDMA)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/907-Mr._George_Mylonogiannis.png",
+  "slug": "george-mylonogiannis"
+ },
+ {
+  "i": 13,
+  "honorific": "Mr",
+  "name": "George Pitsilis",
+  "display": "Mr. George Pitsilis",
+  "title": "Governor",
+  "org": "Independent Authority for Public Revenue - Hellenic Republic",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Untitled_design_25.png",
+  "slug": "george-pitsilis"
+ },
+ {
+  "i": 14,
+  "honorific": "Mr",
+  "name": "Spyros Kaminaris",
+  "display": "Mr. Spyros Kaminaris",
+  "title": "Partner, Head of Tax",
+  "org": "EY Greece",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Kaminaris_1.png",
+  "slug": "spyros-kaminaris"
+ },
+ {
+  "i": 15,
+  "honorific": "Mr",
+  "name": "Apostolos Gkoutzinis",
+  "display": "Mr. Apostolos Gkoutzinis",
+  "title": "Partner",
+  "org": "Milbank",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Gkoutzinis__Apostolos_photo-removebg-preview-modified.png",
+  "slug": "apostolos-gkoutzinis"
+ },
+ {
+  "i": 16,
+  "honorific": "Mr",
+  "name": "Piotr Mietkowski",
+  "display": "Mr. Piotr Mietkowski",
+  "title": "Head of Investment Banking for CEE, Greece and Turkey",
+  "org": "BNP Paribas Group",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/cropped_circle_image-70-2-scaled.png",
+  "slug": "piotr-mietkowski"
+ },
+ {
+  "i": 17,
+  "honorific": "Mr",
+  "name": "Georgios Keros",
+  "display": "Mr. Georgios Keros",
+  "title": "Chief Financial Officer",
+  "org": "Capital Maritime Finance Corp.",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Keros.png",
+  "slug": "georgios-keros"
+ },
+ {
+  "i": 18,
+  "honorific": "Ms",
+  "name": "Penelope Lazaridou",
+  "display": "Ms. Penelope Lazaridou",
+  "title": "Group CFO, Executive Board Director & BoD Member",
+  "org": "GEK TERNA Group of Companies",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/cropped_circle_image-55-scaled.png",
+  "slug": "penelope-lazaridou"
+ },
+ {
+  "i": 19,
+  "honorific": "Ms",
+  "name": "Fotini Ioannou",
+  "display": "Ms. Fotini Ioannou",
+  "title": "Group CFO, Executive BoD Member",
+  "org": "METLEN",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/cropped_circle_image-67-scaled.png",
+  "slug": "fotini-ioannou"
+ },
+ {
+  "i": 20,
+  "honorific": "Mr",
+  "name": "Konstantinos Alexandridis",
+  "display": "Mr. Konstantinos Alexandridis",
+  "title": "Group CFO",
+  "org": "PPC",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/10/cropped_circle_image-60-1.png",
+  "slug": "konstantinos-alexandridis"
+ },
+ {
+  "i": 21,
+  "honorific": "Mr",
+  "name": "Spiros Tassis",
+  "display": "Mr. Spiros Tassis",
+  "title": "Partner (TMT, IP, Data & Digital Markets)",
+  "org": "PotamitisVekris Law Partnership",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Tassis.png",
+  "slug": "spiros-tassis"
+ },
+ {
+  "i": 22,
+  "honorific": "Mr",
+  "name": "Thanos Papadimitriou",
+  "display": "Mr. Thanos Papadimitriou",
+  "title": "Chair",
+  "org": "PHAROS AI Factory",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Thanos-Papadimitriou.png",
+  "slug": "thanos-papadimitriou"
+ },
+ {
+  "i": 23,
+  "honorific": "Mr",
+  "name": "Yannis Stamoulis",
+  "display": "Mr. Yannis Stamoulis",
+  "title": "Chief Strategy Officer, Senior M&A Advisor to CEO",
+  "org": "THEON",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Stamoulis-1.png",
+  "slug": "yannis-stamoulis"
+ },
+ {
+  "i": 24,
+  "honorific": "Mr",
+  "name": "Constantinos Lambadarios",
+  "display": "Mr. Constantinos Lambadarios",
+  "title": "Managing Partner",
+  "org": "Lambadarios Law",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/lambadarios-removebg-preview_1-modified_1.png",
+  "slug": "constantinos-lambadarios"
+ },
+ {
+  "i": 25,
+  "honorific": "Mr",
+  "name": "Antonis Mitzalis",
+  "display": "Mr. Antonis Mitzalis",
+  "title": "Executive Director",
+  "org": "AVAX Group",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Mitzalis.png",
+  "slug": "antonis-mitzalis"
+ },
+ {
+  "i": 26,
+  "honorific": "Mr",
+  "name": "Giannis Papadopoulos",
+  "display": "Mr. Giannis Papadopoulos",
+  "title": "Founding Partner - Vice Chairman - Head of Infra and Energy Efficiency",
+  "org": "EOS Global Investors",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Papadopoulos.png",
+  "slug": "giannis-papadopoulos"
+ },
+ {
+  "i": 27,
+  "honorific": "Mr",
+  "name": "Harry Sachinis",
+  "display": "Mr. Harry Sachinis",
+  "title": "Chief Executive Officer",
+  "org": "Athens Water Supply & Sewerage Company SA (EYDAP)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/cropped_circle_image-4.png",
+  "slug": "harry-sachinis"
+ },
+ {
+  "i": 28,
+  "honorific": "Mr",
+  "name": "Manolis Sigalas",
+  "display": "Mr. Manolis Sigalas",
+  "title": "President Europe",
+  "org": "Hill International",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/B14A9507-removebg-preview-modified_1.png",
+  "slug": "manolis-sigalas"
+ },
+ {
+  "i": 29,
+  "honorific": "Mr",
+  "name": "Spyros Kokkolis",
+  "display": "Mr. Spyros Kokkolis",
+  "title": "Deputy CFO & Strategic Procurement of Non-Ferrous Metals and Energy",
+  "org": "Viohalco",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Spyros-Kokkolis.png",
+  "slug": "spyros-kokkolis"
+ },
+ {
+  "i": 30,
+  "honorific": "Ms",
+  "name": "Nadia Xirogianni",
+  "display": "Ms. Nadia Xirogianni",
+  "title": "Chief Financial Officer",
+  "org": "Athens International Airport (ΑΙΑ)",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/cropped_circle_image-77.png",
+  "slug": "nadia-xirogianni"
+ },
+ {
+  "i": 31,
+  "honorific": "Mr",
+  "name": "Giulio Baratta",
+  "display": "Mr. Giulio Baratta",
+  "title": "Global Co-Head of IG Finance",
+  "org": "BNP Paribas",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/10/cropped_circle_image-63.png",
+  "slug": "giulio-baratta"
+ },
+ {
+  "i": 32,
+  "honorific": "Mr",
+  "name": "Morven Jones",
+  "display": "Mr. Morven Jones",
+  "title": "Managing Director",
+  "org": "Nomura",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Jones_1.png",
+  "slug": "morven-jones"
+ },
+ {
+  "i": 33,
+  "honorific": "Mr",
+  "name": "Dimitrios Tsakonas",
+  "display": "Mr. Dimitrios Tsakonas",
+  "title": "Director General",
+  "org": "Public Debt Management Agency",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Untitled_design_24.png",
+  "slug": "dimitrios-tsakonas"
+ },
+ {
+  "i": 34,
+  "honorific": "Ms",
+  "name": "Eleni Stazilova",
+  "display": "Ms. Eleni Stazilova",
+  "title": "Counsel, Energy and Projects",
+  "org": "Bernitsas",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/cropped_circle_image-57.png",
+  "slug": "eleni-stazilova"
+ },
+ {
+  "i": 35,
+  "honorific": "Mr",
+  "name": "Joshua Volz",
+  "display": "Mr. Joshua Volz",
+  "title": "Special Envoy for Global Energy Integration",
+  "org": "U.S. Department of Energy",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/12/cropped_circle_image-8.png",
+  "slug": "joshua-volz"
+ },
+ {
+  "i": 36,
+  "honorific": "Mr",
+  "name": "Alexandros Exarchou",
+  "display": "Mr. Alexandros Exarchou",
+  "title": "Chairman & CEO",
+  "org": "AKTOR Group of Companies",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/01/exarchou.png",
+  "slug": "alexandros-exarchou"
+ },
+ {
+  "i": 37,
+  "honorific": "Ms",
+  "name": "Catherine M. Karatzas",
+  "display": "Ms. Catherine M. Karatzas",
+  "title": "Managing Partner",
+  "org": "Karatzas & Partners",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/cropped_circle_image-58.png",
+  "slug": "catherine-karatzas"
+ },
+ {
+  "i": 38,
+  "honorific": "Mr",
+  "name": "Leandros Katsouris",
+  "display": "Mr. Leandros Katsouris",
+  "title": "Head of Greece & Cyprus Investment Banking",
+  "org": "Bank of America",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/katsouris-150x150-1.png",
+  "slug": "leandros-katsouris"
+ },
+ {
+  "i": 39,
+  "honorific": "Mr",
+  "name": "Will Kinzel",
+  "display": "Mr. Will Kinzel",
+  "title": "Global Head of Government Affairs",
+  "org": "Carlyle Group",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Will-Kinzel.png",
+  "slug": "will-kinzel"
+ },
+ {
+  "i": 40,
+  "honorific": "Mr",
+  "name": "Yannis Papachristou",
+  "display": "Mr. Yannis Papachristou",
+  "title": "CEO & Executive Member of the Board",
+  "org": "Hellenic Growth Fund",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Papachristou.png",
+  "slug": "yannis-papachristou"
+ },
+ {
+  "i": 41,
+  "honorific": "Ms",
+  "name": "Antigoni Lymperopoulou",
+  "display": "Ms. Antigoni Lymperopoulou",
+  "title": "Chief Executive Officer",
+  "org": "Hellenic Development Bank of Investments - (HDBI ex TANEO)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/lymperopoulou-scaled.png",
+  "slug": "antigoni-lymperopoulou"
+ },
+ {
+  "i": 42,
+  "honorific": "Ms",
+  "name": "Kloy Tsiaga",
+  "display": "Ms. Kloy Tsiaga",
+  "title": "Founding & Managing Partner",
+  "org": "Thesis Law Firm",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/10/cropped_circle_image-11.png",
+  "slug": "kloy-tsiaga"
+ },
+ {
+  "i": 43,
+  "honorific": "Mr",
+  "name": "Dimitris Manoussakis",
+  "display": "Mr. Dimitris Manoussakis",
+  "title": "Managing Partner & Founder",
+  "org": "Kentriki - Savills Greece",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Manoussakis__Dimitris_photo-removebg-preview-modified-1.png",
+  "slug": "dimitris-manoussakis"
+ },
+ {
+  "i": 44,
+  "honorific": "Ms",
+  "name": "Angeliki Touziou",
+  "display": "Ms. Angeliki Touziou",
+  "title": "Chief Executive Officer",
+  "org": "Orilina Properties",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/10/cropped_circle_image-12-1.png",
+  "slug": "angeliki-touziou"
+ },
+ {
+  "i": 45,
+  "honorific": "Mr",
+  "name": "Iossif P. Kiouroukoglou",
+  "display": "Mr. Iossif P. Kiouroukoglou",
+  "title": "Chief of Wholesale Banking",
+  "org": "Alpha Bank",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Kiouroukoglou.png",
+  "slug": "iossif-kiouroukoglou"
+ },
+ {
+  "i": 46,
+  "honorific": "Mr",
+  "name": "Dimitris Andriopoulos",
+  "display": "Mr. Dimitris Andriopoulos",
+  "title": "CEO",
+  "org": "Dimand Group",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/cropped_circle_image-52-scaled.png",
+  "slug": "dimitris-andriopoulos"
+ },
+ {
+  "i": 47,
+  "honorific": "Dr",
+  "name": "Orestis Omran",
+  "display": "Dr. Orestis Omran",
+  "title": "Partner, Energy & Infrastructure; Co-Chair, Brussels Office",
+  "org": "Paul Hastings LLP",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/cropped_circle_image-68.png",
+  "slug": "orestis-omran"
+ },
+ {
+  "i": 48,
+  "honorific": "Mr",
+  "name": "Panos Benos",
+  "display": "Mr. Panos Benos",
+  "title": "CFO",
+  "org": "Energean",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/10/Benos.png",
+  "slug": "panos-benos"
+ },
+ {
+  "i": 49,
+  "honorific": "Mr",
+  "name": "Anastasios Vlassopoulos",
+  "display": "Mr. Anastasios Vlassopoulos",
+  "title": "CEO & Head of Exploration & Production Business Unit",
+  "org": "HELLENiQ UPSTREAM S.A.",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Vlassopoulos-1.png",
+  "slug": "anastasios-vlassopoulos"
+ },
+ {
+  "i": 50,
+  "honorific": "Mr",
+  "name": "Rikard Scoufias",
+  "display": "Mr. Rikard Scoufias",
+  "title": "Non-Executive Chairman of the BoD",
+  "org": "HEREMA",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/10/cropped_circle_image-70.png",
+  "slug": "rikard-scoufias"
+ },
+ {
+  "i": 51,
+  "honorific": "Mr",
+  "name": "Geoffrey R. Pyatt",
+  "display": "Mr. Geoffrey R. Pyatt",
+  "title": "Senior Managing Director, Energy & Critical Minerals",
+  "org": "McLarty Associates – Former US Ambassador to Greece",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Untitled_design_28.png",
+  "slug": "geoffrey-pyatt"
+ },
+ {
+  "i": 52,
+  "honorific": "Mr",
+  "name": "Ioannis Charalampopoulos",
+  "display": "Mr. Ioannis Charalampopoulos",
+  "title": "Partner | Head of Corporate and M&A",
+  "org": "Machas & Partners Law Firm",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/1_IOANNIS_CHARALAMPOPOULOS-removebg-preview-modified.png",
+  "slug": "ioannis-charalampopoulos"
+ },
+ {
+  "i": 53,
+  "honorific": "Ms",
+  "name": "Eleni Bathianaki",
+  "display": "Ms. Eleni Bathianaki",
+  "title": "Managing Partner",
+  "org": "Halcyon Equity Partners",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Bathianaki-scaled.png",
+  "slug": "eleni-bathianaki"
+ },
+ {
+  "i": 54,
+  "honorific": "Mr",
+  "name": "Nicos Koulis",
+  "display": "Mr. Nicos Koulis",
+  "title": "Chairman & CEO",
+  "org": "DECA Investments AIFM",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Koulis__Nicos_John_photo-removebg-preview-modified.png",
+  "slug": "nicos-koulis"
+ },
+ {
+  "i": 55,
+  "honorific": "Mr",
+  "name": "Pantelis Papageorgiou",
+  "display": "Mr. Pantelis Papageorgiou",
+  "title": "co-founder, Partner & CEO",
+  "org": "Elikonos Capital",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Papageorgiou-Pantelis.png",
+  "slug": "pantelis-papageorgiou"
+ },
+ {
+  "i": 56,
+  "honorific": "Mr",
+  "name": "Stavros Tamvakakis",
+  "display": "Mr. Stavros Tamvakakis",
+  "title": "",
+  "org": "EOS Global Investors",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/12/cropped_circle_image-78.png",
+  "slug": "stavros-tamvakakis"
+ },
+ {
+  "i": 57,
+  "honorific": "H.E",
+  "name": "Kyriakos Pierrakakis",
+  "display": "H.E. Kyriakos Pierrakakis",
+  "title": "Minister of Economy & Finance",
+  "org": "Hellenic Republic (via video message)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Pierrakakis.png",
+  "slug": "kyriakos-pierrakakis"
+ },
+ {
+  "i": 58,
+  "honorific": "Mr",
+  "name": "Konstantinos Angelopoulos",
+  "display": "Mr. Konstantinos Angelopoulos",
+  "title": "Deputy CEO, Financial Institutions and Investments",
+  "org": "Hellenic Growth Fund",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/10/Angelopoulos.png",
+  "slug": "konstantinos-angelopoulos"
+ },
+ {
+  "i": 59,
+  "honorific": "Mr",
+  "name": "George D. Tsopelas",
+  "display": "Mr. George D. Tsopelas",
+  "title": "Chairman",
+  "org": "McKinsey & Co., Greece & Cyprus",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Screenshot_2023-10-20_121206-modified-removebg-preview-modified.png",
+  "slug": "george-tsopelas"
+ },
+ {
+  "i": 60,
+  "honorific": "H.E",
+  "name": "Anna Karamanli",
+  "display": "H.E. Anna Karamanli",
+  "title": "Deputy Minister of Tourism",
+  "org": "Hellenic Republic",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Karamanli-Anna.png",
+  "slug": "anna-karamanli"
+ },
+ {
+  "i": 61,
+  "honorific": "Ms",
+  "name": "Fay Georgousis",
+  "display": "Ms Fay Georgousis",
+  "title": "Public Relations",
+  "org": "Greek National Tourism Organization (GNTO), North America Office",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Fay-Georgousis.png",
+  "slug": "fay-georgousis"
+ },
+ {
+  "i": 62,
+  "honorific": "Mr",
+  "name": "George Kallimasias",
+  "display": "Mr. George Kallimasias",
+  "title": "Managing Director (CEO) & Member of the BoD",
+  "org": "Athens International Airport (AIA)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Untitled-1.jpg",
+  "slug": "george-kallimasias"
+ },
+ {
+  "i": 63,
+  "honorific": "Mr",
+  "name": "Nicholas Mellis",
+  "display": "Mr. Nicholas Mellis",
+  "title": "Senior Vice President, Acquisitions",
+  "org": "Highgate",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Nick-Mellis.png",
+  "slug": "nicholas-mellis"
+ },
+ {
+  "i": 64,
+  "honorific": "Mr",
+  "name": "Luis Picas Asmarats",
+  "display": "Mr. Luis Picas Asmarats",
+  "title": "Managing Director of Investments",
+  "org": "Hotel Investment Partners (HIP)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Asmarats.png",
+  "slug": "luis-picas-asmarats"
+ },
+ {
+  "i": 65,
+  "honorific": "Mr",
+  "name": "Stelios Koutsivitis",
+  "display": "Mr. Stelios Koutsivitis",
+  "title": "President",
+  "org": "SWOT Hospitality",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Koutsivitis.png",
+  "slug": "stelios-koutsivitis"
+ },
+ {
+  "i": 66,
+  "honorific": "Mr",
+  "name": "Odisseas Athanasiou",
+  "display": "Mr. Odisseas Athanasiou",
+  "title": "Chief Executive Officer",
+  "org": "LAMDA Development",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Athanasiou__Odisseas_photo-removebg-preview-modified.png",
+  "slug": "odisseas-athanasiou"
+ },
+ {
+  "i": 67,
+  "honorific": "Mr",
+  "name": "Chris Taylor",
+  "display": "Mr. Chris Taylor",
+  "title": "Global Head of Listings and Services",
+  "org": "NYSE Group",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/samy_4.png",
+  "slug": "chris-taylor"
+ },
+ {
+  "i": 68,
+  "honorific": "Dr",
+  "name": "Nikolas P. Tsakos",
+  "display": "Dr. Nikolas P. Tsakos",
+  "title": "Founder & CEO",
+  "org": "TEN Ltd. (NYSE: TEN)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/N.-Tsakos-1.png",
+  "slug": "nikolas-tsakos"
+ },
+ {
+  "i": 69,
+  "honorific": "H.E",
+  "name": "Christos Dimas",
+  "display": "H.E. Christos Dimas",
+  "title": "Minister of Infrastructure and Transport",
+  "org": "Hellenic Republic",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/08/cropped_circle_image-71.png",
+  "slug": "christos-dimas"
+ },
+ {
+  "i": 70,
+  "honorific": "Mr",
+  "name": "Evangelos Mytilineos",
+  "display": "Mr. Evangelos Mytilineos",
+  "title": "Executive Chairman",
+  "org": "METLEN",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Mytilineos.png",
+  "slug": "evangelos-mytilineos"
+ },
+ {
+  "i": 71,
+  "honorific": "Mr",
+  "name": "George Zanias",
+  "display": "Mr. George Zanias",
+  "title": "Former Minister of Finance; Chairman",
+  "org": "Hellenic Bank Association",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/cropped_circle_image-2.png",
+  "slug": "george-zanias"
+ },
+ {
+  "i": 72,
+  "honorific": "Mr",
+  "name": "George Poulopoulos",
+  "display": "Mr. George Poulopoulos",
+  "title": "Partner",
+  "org": "EY Greece",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/George-Poulopoulos.png",
+  "slug": "george-poulopoulos"
+ },
+ {
+  "i": 73,
+  "honorific": "Mr",
+  "name": "Evangelos Kanelis",
+  "display": "Mr. Evangelos Kanelis",
+  "title": "Chief Strategy Officer",
+  "org": "CrediaBank",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Kanellis-scaled.png",
+  "slug": "evangelos-kanelis"
+ },
+ {
+  "i": 74,
+  "honorific": "Mr",
+  "name": "Christos Christodoulou",
+  "display": "Mr. Christos Christodoulou",
+  "title": "General Manager, Group Chief Financial Officer",
+  "org": "National Bank of Greece",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Christodoulou_1.png",
+  "slug": "christos-christodoulou"
+ },
+ {
+  "i": 75,
+  "honorific": "Mr",
+  "name": "Yannis Loizos",
+  "display": "Mr. Yannis Loizos",
+  "title": "Partner, M&A",
+  "org": "Koutalidis Law Firm",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Loizos.png",
+  "slug": "yannis-loizos"
+ },
+ {
+  "i": 76,
+  "honorific": "Ms",
+  "name": "Eleni Vrettou",
+  "display": "Ms. Eleni Vrettou",
+  "title": "CEO",
+  "org": "CrediaBank",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/E._Vrettou.png",
+  "slug": "eleni-vrettou"
+ },
+ {
+  "i": 77,
+  "honorific": "Mr",
+  "name": "Dimitris Koutsopoulos",
+  "display": "Mr. Dimitris Koutsopoulos",
+  "title": "CEO",
+  "org": "Deloitte Greece",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/08/Speaker-profiles.png",
+  "slug": "dimitris-koutsopoulos"
+ },
+ {
+  "i": 78,
+  "honorific": "Mr",
+  "name": "George Katsikas",
+  "display": "Mr. George Katsikas",
+  "title": "Managing Director and member of the Financial Institution Group (FIG)",
+  "org": "UBS Investment Bank",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/11/cropped_circle_image-49.png",
+  "slug": "george-katsikas"
+ },
+ {
+  "i": 79,
+  "honorific": "Mr",
+  "name": "Panos T. Xenokostas",
+  "display": "Mr. Panos T. Xenokostas",
+  "title": "Founder, President, and CEO",
+  "org": "ONEX Shipyards & Technologies Group",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Xenokostas-1.png",
+  "slug": "panos-xenokostas"
+ },
+ {
+  "i": 80,
+  "honorific": "Ms",
+  "name": "Elizabeth J. Kirk",
+  "display": "Ms. Elizabeth J. Kirk",
+  "title": "Partner",
+  "org": "White & Case LLP",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/08/Ms.-Elizabeth-Kirk-1.png",
+  "slug": "elizabeth-kirk"
+ },
+ {
+  "i": 81,
+  "honorific": "Mr",
+  "name": "Harris Mehos",
+  "display": "Mr. Harris Mehos",
+  "title": "Managing Director",
+  "org": "U.S. International Development Finance Corporation (DFC)",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/10/cropped_circle_image-19.png",
+  "slug": "harris-mehos"
+ },
+ {
+  "i": 82,
+  "honorific": "Mr",
+  "name": "Jeff Wilson",
+  "display": "Mr. Jeff Wilson",
+  "title": "Chief Strategy Officer",
+  "org": "U.S. Export-Import Bank (EXIM)",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Jeff-Wilson.png",
+  "slug": "jeff-wilson"
+ },
+ {
+  "i": 83,
+  "honorific": "Mr",
+  "name": "Aris Kourkoumelis",
+  "display": "Mr. Aris Kourkoumelis",
+  "title": "Assistant Secretary for Trade and Economic Security",
+  "org": "Homeland Security",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/11/cropped_circle_image-80.png",
+  "slug": "aris-kourkoumelis"
+ },
+ {
+  "i": 84,
+  "honorific": "Mr",
+  "name": "Panos Katsambas",
+  "display": "Mr. Panos Katsambas",
+  "title": "Global Co-Head Financial Industry Group; Partner",
+  "org": "Reed Smith LLP",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Panos-Katsambas.png",
+  "slug": "panos-katsambas"
+ },
+ {
+  "i": 85,
+  "honorific": "Ms",
+  "name": "Vered Caplan",
+  "display": "Ms. Vered Caplan",
+  "title": "Director and CEO",
+  "org": "Alpha AI Biotech ( Cyprus) Ltd",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Vered-Caplan-scaled.png",
+  "slug": "vered-caplan"
+ },
+ {
+  "i": 86,
+  "honorific": "Mr",
+  "name": "Alexandros Argyros",
+  "display": "Mr. Alexandros Argyros",
+  "title": "Managing Director and Co-Head of Investment Banking",
+  "org": "AXIA Ventures Group Ltd",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Argyros-2.png",
+  "slug": "alexandros-argyros"
+ },
+ {
+  "i": 87,
+  "honorific": "Mr",
+  "name": "Alexander Walsh",
+  "display": "Mr. Alexander Walsh",
+  "title": "Senior Managing Director",
+  "org": "Blackstone",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/Walsh_Alexander_4530c9.jpeg",
+  "slug": "alexander-walsh"
+ },
+ {
+  "i": 88,
+  "honorific": "Mr",
+  "name": "James Christopoulos",
+  "display": "Mr. James Christopoulos",
+  "title": "Partner",
+  "org": "CVC",
+  "photo": "https://capitallink.com/wp-content/uploads/2025/02/Headshot_JC-removebg-preview-fotor-20231107141424.png",
+  "slug": "james-christopoulos"
+ },
+ {
+  "i": 89,
+  "honorific": "Mr",
+  "name": "George Makripidis",
+  "display": "Mr. George Makripidis",
+  "title": "Partner, Head of Deals",
+  "org": "PwC",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/10/Makripidis.png",
+  "slug": "george-makripidis"
+ },
+ {
+  "i": 90,
+  "honorific": "H.E",
+  "name": "Stavros N. Papastavrou",
+  "display": "H.E. Stavros N. Papastavrou",
+  "title": "Minister of Environment and Energy",
+  "org": "Hellenic Republic",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/12/Papastavrou.png",
+  "slug": "stavros-papastavrou"
+ },
+ {
+  "i": 91,
+  "honorific": "The Honorable",
+  "name": "Nicole Malliotakis",
+  "display": "The Honorable Nicole Malliotakis",
+  "title": "Congresswoman",
+  "org": "New York's 11th Congressional District",
+  "photo": "https://capitallink.com/wp-content/uploads/2026/11/MALLIOTAKIS-NICOLE.png",
+  "slug": "nicole-malliotakis"
+ }
+]
